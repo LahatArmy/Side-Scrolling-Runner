@@ -18,10 +18,10 @@
 - [✓] Create .gitignore for Unity project
 
 ### 1.2 Core Architecture
-- [ ] Create `Singleton.cs` base class
-- [ ] Create `GameManager.cs` with state machine (MainMenu, GameLoading, GameStarting, GamePlaying, GamePaused, GameOver, GameVictory)
-- [ ] Create `EventManager.cs` for game events
-- [ ] Test state transitions with debug logs
+- [✓] Create `Singleton.cs` base class
+- [✓] Create `GameManager.cs` with state machine (MainMenu, GameLoading, GameStarting, GamePlaying, GamePaused, GameOver, GameVictory)
+- [✓] Create `EventManager.cs` for game events
+- [✓] Test state transitions with debug logs
 
 ### 1.3 ScriptableObjects Setup
 - [ ] Create `CharacterData.cs` ScriptableObject
