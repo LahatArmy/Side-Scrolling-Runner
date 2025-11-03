@@ -13,7 +13,7 @@
 ### 1.1 Project Initialization
 - [✓] Create new Unity 6.0 project with URP template
 - [✓] Set up folder structure as per GDD Section 12
-- [ ] Configure Android build settings (orientation, target API)
+- [✓] Configure Android build settings (orientation, target API)
 - [✓] Set up version control (Git)
 - [✓] Create .gitignore for Unity project
 
@@ -24,9 +24,9 @@
 - [✓] Test state transitions with debug logs
 
 ### 1.3 ScriptableObjects Setup
-- [ ] Create `CharacterData.cs` ScriptableObject
-- [ ] Create 3 CharacterData assets (Forester, Urban Runner, Mountaineer)
-- [ ] Populate character stats (speed, skill type)
+- [✓] Create `CharacterData.cs` ScriptableObject
+- [✓] Create 3 CharacterData assets (Forester, Urban Runner, Mountaineer)
+- [✓] Populate character stats (speed, skill type)
 
 **Phase 1 Milestone:** ✓ Project structure ready, core managers functional
 
