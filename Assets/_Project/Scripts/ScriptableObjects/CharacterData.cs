@@ -1,32 +1,30 @@
 using UnityEngine;
 
-namespace Project.ScriptableObjects
+[CreateAssetMenu(fileName = "New Character", menuName = "Game/Character Data")]
+public class CharacterData : ScriptableObject
 {
-    public enum SkillType
-    {
-        Magnet = 0,
-        Shield = 1,
-        Invulnerable = 2
-    }
-
-    [CreateAssetMenu(fileName = "CharacterData", menuName = "Project/Character Data", order = 0)]
-    public class CharacterData : ScriptableObject
-    {
-        public string displayName;
-        [TextArea]
-        public string description;
-
-        [Header("Stats")]
-        [Min(0f)] public float speed = 10f;
-        public SkillType skill = SkillType.Magnet;
-
-        [Header("References")]
-        public GameObject characterPrefab;
-        public Sprite icon;
-
-        [Header("Stage")] 
-        public string stageSceneName;
-    }
+    [Header("Character Info")]
+    public string characterName;
+    public Sprite characterImage;
+    
+    [Header("Stats")]
+    [Range(1, 20)]
+    public float speed = 10f;
+    
+    [Header("Skill")]
+    public SkillType skillType;
+    
+    [Header("Scene")]
+    public string sceneName; // e.g., "Game_Forest", "Game_City", "Game_Icy"
+    
+    [Header("Prefab Reference")]
+    public GameObject characterPrefab; // Optional: Reference to character prefab
 }
 
+public enum SkillType
+{
+    Magnet,
+    Shield,
+    Invulnerable
+}
 
